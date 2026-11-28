@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Broadcast outer ring -->
+    <path
+        android:pathData="M27,54 C27,39.09 39.09,27 54,27 C68.91,27 81,39.09 81,54"
+        android:strokeWidth="3.5"
+        android:strokeColor="#7C4DFF"
+        android:strokeLineCap="round" />
+
+    <!-- Broadcast inner ring -->
+    <path
+        android:pathData="M34,54 C34,42.95 42.95,34 54,34 C65.05,34 74,42.95 74,54"
+        android:strokeWidth="3"
+        android:strokeColor="#00E5FF"
+        android:strokeLineCap="round" />
+
+    <!-- Video Camera body -->
+    <path
+        android:pathData="M32,48 L56,48 C59.3,48 62,50.7 62,54 L62,68 C62,71.3 59.3,74 56,74 L32,74 C28.7,74 26,71.3 26,68 L26,54 C26,50.7 28.7,48 32,48 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="26"
+                android:startY="48"
+                android:endX="62"
+                android:endY="74"
+                android:type="linear">
+                <item android:color="#FF2A85" android:offset="0.0" />
+                <item android:color="#7928CA" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Camera Lens Cone -->
+    <path
+        android:pathData="M62,56 L76,49 C77.5,47.9 79,49.1 79,51 L79,71 C79,72.9 77.5,74.1 76,73 L62,66 Z"
+        android:fillColor="#00E5FF" />
+
+    <!-- Live indicator dot inside camera -->
+    <path
+        android:pathData="M44,61 m-4,0 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0"
+        android:fillColor="#FFFFFF" />
+
+    <!-- Sparkle accent top right -->
+    <path
+        android:pathData="M81,33 L83,38 L88,40 L83,42 L81,47 L79,42 L74,40 L79,38 Z"
+        android:fillColor="#FFD700" />
+</vector>
