@@ -1,5 +1,3 @@
-.github/workflows/android-apk.yml
-
 name: Build AuraLive APK
 
 on:
@@ -41,4 +39,3 @@ jobs:
         with:
           name: AuraLive-APK
           path: app/build/outputs/apk/debug/*.apk
-          
